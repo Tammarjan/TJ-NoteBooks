@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>TJ Notebooks</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f5f7f4;color:#193c36;font:16px system-ui;max-width:850px}header{background:#11594f;color:white;padding:26px 20px 22px;border-radius:0 0 26px 26px}h1{font-size:29px;margin:6px 0 18px;letter-spacing:-1px}small{font-size:11px;font-weight:700;letter-spacing:1.4px;color:#f5d590}input,select,button,a{font:inherit;border:none;border-radius:12px;padding:12px;color:#11594f;background:white;min-width:0}input{width:100%}select{flex:1}button,a{cursor:pointer;font-size:14px;font-weight:600;text-decoration:none;display:inline-block;background:#e7f2ed}button:active,a:active{opacity:.65}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.on{background:#11594f;color:white}main{padding:6px 16px 40px}article{border:1px solid #dbe4df;background:white;padding:16px;border-radius:16px;margin:12px 0}h2{font-size:19px;margin:6px 0 10px}p{font-size:13px;color:#526962;margin:12px 0 4px}b{color:#905313;font-size:12px}#reader{text-align:center}img{display:block;width:100%;margin:auto}nav{position:sticky;top:0;background:white;padding:8px;display:flex;gap:6px;align-items:center;justify-content:space-between}nav select{max-width:135px}button:disabled{opacity:.4}[hidden]{display:none!important}
+</style>
+<div id="home"><header><small>TJ &nbsp; / &nbsp; STUDY LIBRARY</small><h1>My notebooks</h1>
+<input id="q" type="search" placeholder="Search by subject or book" aria-label="Search">
+<div class="row"><select id="grade" aria-label="Class"><option value="">All classes</option></select><select id="lang" aria-label="Medium"><option value="">Both languages</option><option>Sindhi</option><option>Urdu</option></select></div></header>
+<main><div class="row"><button id="all">All books</button><button id="mine">With notebooks</button></div><p id="count"></p><section id="list"></section></main></div>
+<div id="reader" hidden><nav><button onclick="history.back()">‹ Library</button><button id="prev" aria-label="Previous page">−</button><select id="pg" aria-label="Page"></select><button id="next" aria-label="Next page">+</button></nav><img id="page" alt="Notebook page"><p id="caption"></p></div>
+<script src="catalog.js"></script><script src="pages.js"></script>
+<script>
+const el=id=>document.getElementById(id), cls=n=>n?'Class '+n:'Kachi';
+let only=false;
+for(let n=0;n<=12;n++)el('grade').add(new Option(cls(n),n));
+for(let id of ['q','grade','lang'])el(id).oninput=draw;
+el('mine').onclick=()=>{only=true;draw()};el('all').onclick=()=>{only=false;draw()};
+function draw(){
+ el('mine').className=only?'on':'';el('all').className=only?'':'on';
+ let out=el('list');out.replaceChildren();
+ for(let [id,n,m,t] of [...books].sort((a,b)=>(bundled[b[0]]||0)-(bundled[a[0]]||0))){
+ let saved=window.Notebook&&Notebook.has(id);
+ if(only&&!saved&&!bundled[id]||el('grade').value&&+el('grade').value!==n||el('lang').value&&! (el('lang').value===m)||!(t+' '+m+' '+cls(n)).toLowerCase().includes(el('q').value.trim().toLowerCase()))continue;
+ let card=document.createElement('article');out.append(card);
+ function add(tag,text,fn,parent=card){let e=document.createElement(tag);e.textContent=text;if(fn)e.onclick=fn;parent.append(e);return e}
+ add('b',cls(n)+'   /   '+m);add('h2',t);
+ if(bundled[id])add('button','Read notebook · '+bundled[id]+' pages',()=>location.hash=id).className='on';
+ else if(!saved)add('p','Notebook pending');
+ if(saved)add('button','Open my PDF',()=>Notebook.read(id)).className='on';
+ let row=add('div','');row.className='row';
+ add('a','STBB textbook ↗',null,row).href='https://ebooks.stbb.edu.pk/book.php?id='+id;
+ if(window.Notebook)add('button',saved?'Change PDF':'+ Link PDF',()=>Notebook.pick(id),row);
+ }
+ el('count').textContent=out.children.length?out.children.length+' results · Textbook links require internet':'No matches. Try another class or subject.';
+}
+function route(){
+ let id=Number(location.hash.slice(1)),total=bundled[id];
+ el('home').hidden=!!total;el('reader').hidden=!total;if(!total)return;
+ let pg=el('pg');pg.replaceChildren();for(let i=1;i<=total;i++)pg.add(new Option(i+' of '+total,i));
+ function show(i){pg.value=i;localStorage['p'+id]=i;el('page').src=id+'/'+i+'.webp';el('prev').disabled=i===1;el('next').disabled=i===total;scrollTo(0,0)}
+ el('prev').onclick=()=>show(+pg.value-1);el('next').onclick=()=>show(+pg.value+1);pg.onchange=()=>show(+pg.value);
+ el('caption').textContent=books.find(x=>x[0]===id).slice(2).join(' · ')+' · Pinch to zoom';
+ show(Math.min(total,+localStorage['p'+id]||1));
+}
+onhashchange=route;draw();route();
+</script></html>
