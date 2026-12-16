@@ -14,3 +14,4 @@
 .paper{background-size:100% var(--rule)}
 @media print{:root{background:#fff!important}.paper .source{direction:ltr;text-align:left;line-height:1.4}}
 .pdf-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;margin:0 0 10px}.pdf-controls span{font-size:14px;font-weight:700}.pdf-controls button:disabled{opacity:.42;cursor:default}.pdf-canvas-host{overflow:auto;background:#e9eeeb;border-radius:10px;min-height:220px}.pdf-canvas-host canvas{display:block;margin:0 auto;background:#fff;box-shadow:0 2px 10px #153a2820}
+.scan-page{display:block;width:100%;height:auto;margin:0 auto;background:white;box-shadow:0 2px 12px #16302422}.pdf-controls select{width:auto;min-width:88px}

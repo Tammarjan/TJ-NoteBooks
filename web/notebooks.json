@@ -7,7 +7,8 @@
       "status": "partial",
       "json": "notebooks/116.json",
       "pdf": "notebooks/116.pdf",
-      "referencePdf": "notebooks/116-complete.pdf"
+      "referencePdf": "notebooks/116-complete.pdf",
+      "referenceIndex": "notebooks/116-pages.json"
     },
     {
       "id": 328,
@@ -15,7 +16,8 @@
       "status": "partial",
       "json": "notebooks/328.json",
       "pdf": "notebooks/328.pdf",
-      "referencePdf": "notebooks/328-complete.pdf"
+      "referencePdf": "notebooks/328-complete.pdf",
+      "referenceIndex": "notebooks/328-pages.json"
     }
   ]
 }
