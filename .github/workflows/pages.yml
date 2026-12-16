@@ -8,38 +8,38 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
   pages: write
   id-token: write
 concurrency:
   group: tj-pages
   cancel-in-progress: true
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: web
   deploy:
-    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Wait for artifact metadata
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Assemble approved full notebooks
         run: |
-          for i in {1..12}; do
-            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" --jq '.artifacts[] | select(.name=="github-pages" and .expired==false) | .id' | grep -q '[0-9]'; then exit 0; fi
-            sleep 5
-          done
-          echo "GitHub did not expose the uploaded Pages artifact" >&2
-          exit 1
+          cat notebook-parts/116/*.part > web/notebooks/116-complete.pdf
+          echo "ca1d7ed506560879b58c09e0999139e946c7059fa45d7b04190d100f25b93635  web/notebooks/116-complete.pdf" | sha256sum -c -
+          cat notebook-parts/328/*.part > web/notebooks/328-complete.pdf
+          echo "7a1fb86bb14fd016ac399029f4c18816d340c22c3ffaddab03acaae616c48aa6  web/notebooks/328-complete.pdf" | sha256sum -c -
+      - name: Install mobile PDF viewer
+        run: |
+          mkdir -p web/pdfjs
+          if npm pack pdfjs-dist@4.10.38 --pack-destination /tmp --silent; then
+            tar -xzf /tmp/pdfjs-dist-4.10.38.tgz -C web/pdfjs --strip-components=2 package/legacy/build/pdf.min.mjs package/legacy/build/pdf.worker.min.mjs
+            tar -xzf /tmp/pdfjs-dist-4.10.38.tgz -C web/pdfjs --strip-components=1 package/LICENSE
+          else
+            echo "::warning::PDF.js unavailable; built-in PDF reader remains available."
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

@@ -1,1 +1,21 @@
-{"version":1,"notebooks":[{"id":116,"verified":true,"status":"partial","json":"notebooks/116.json","pdf":"notebooks/116.pdf"},{"id":328,"verified":true,"status":"partial","json":"notebooks/328.json","pdf":"notebooks/328.pdf"}]}
+{
+  "version": 1,
+  "notebooks": [
+    {
+      "id": 116,
+      "verified": true,
+      "status": "partial",
+      "json": "notebooks/116.json",
+      "pdf": "notebooks/116.pdf",
+      "referencePdf": "notebooks/116-complete.pdf"
+    },
+    {
+      "id": 328,
+      "verified": true,
+      "status": "partial",
+      "json": "notebooks/328.json",
+      "pdf": "notebooks/328.pdf",
+      "referencePdf": "notebooks/328-complete.pdf"
+    }
+  ]
+}
