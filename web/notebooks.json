@@ -34,6 +34,42 @@
       "status": "partial",
       "json": "notebooks/20.json",
       "pdf": "notebooks/20.pdf"
+    },
+    {
+      "id": 145,
+      "verified": true,
+      "status": "partial",
+      "json": "notebooks/145.json",
+      "pdf": "notebooks/145-handwritten.pdf",
+      "referencePdf": "notebooks/145-handwritten.pdf",
+      "referenceKind": "generated"
+    },
+    {
+      "id": 146,
+      "verified": true,
+      "status": "partial",
+      "json": "notebooks/146.json",
+      "pdf": "notebooks/146-handwritten.pdf",
+      "referencePdf": "notebooks/146-handwritten.pdf",
+      "referenceKind": "generated"
+    },
+    {
+      "id": 147,
+      "verified": true,
+      "status": "partial",
+      "json": "notebooks/147.json",
+      "pdf": "notebooks/147-handwritten.pdf",
+      "referencePdf": "notebooks/147-handwritten.pdf",
+      "referenceKind": "generated"
+    },
+    {
+      "id": 201,
+      "verified": true,
+      "status": "partial",
+      "json": "notebooks/201.json",
+      "pdf": "notebooks/201-handwritten.pdf",
+      "referencePdf": "notebooks/201-handwritten.pdf",
+      "referenceKind": "generated"
     }
   ]
 }
