@@ -18,6 +18,18 @@
       "pdf": "notebooks/328.pdf",
       "referencePdf": "notebooks/328-complete.pdf",
       "referenceIndex": "notebooks/328-pages.json"
+    },
+    {
+      "id": 143,
+      "verified": true,
+      "status": "partial",
+      "json": "notebooks/143.json"
+    },
+    {
+      "id": 20,
+      "verified": true,
+      "status": "partial",
+      "json": "notebooks/20.json"
     }
   ]
 }

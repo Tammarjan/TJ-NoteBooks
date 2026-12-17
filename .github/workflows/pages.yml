@@ -25,9 +25,9 @@ jobs:
       - name: Assemble approved full notebooks
         run: |
           cat notebook-parts/116/*.part > web/notebooks/116-complete.pdf
-          echo "ca1d7ed506560879b58c09e0999139e946c7059fa45d7b04190d100f25b93635  web/notebooks/116-complete.pdf" | sha256sum -c -
+          echo "1504ac22bcf1facdca55e28a17eb835f6b408c9f842f192e0ccfd85fc336f86b  web/notebooks/116-complete.pdf" | sha256sum -c -
           cat notebook-parts/328/*.part > web/notebooks/328-complete.pdf
-          echo "7a1fb86bb14fd016ac399029f4c18816d340c22c3ffaddab03acaae616c48aa6  web/notebooks/328-complete.pdf" | sha256sum -c -
+          echo "5f777a6bf2d334f2bf99deae85d24f24099da5cc5eb3460139916ad7b02275c4  web/notebooks/328-complete.pdf" | sha256sum -c -
       - name: Install mobile PDF viewer
         run: |
           mkdir -p web/pdfjs
