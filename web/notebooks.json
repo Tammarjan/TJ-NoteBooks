@@ -38,7 +38,7 @@
     {
       "id": 145,
       "verified": true,
-      "status": "partial",
+      "status": "complete",
       "json": "notebooks/145.json",
       "pdf": "notebooks/145-handwritten.pdf",
       "referencePdf": "notebooks/145-handwritten.pdf",
