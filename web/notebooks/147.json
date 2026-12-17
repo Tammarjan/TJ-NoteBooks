@@ -1,1 +1,296 @@
-{"title":"My English IX — Unit 1 Reading","medium":"English","chapters":[{"title":"Unit 1 — Ethics and Character Building","source":"STBB My English IX, pp. 2–9, section 1.1 Reading Comprehension. Original answer key; later sections pending.","items":[{"type":"exercise","text":"Pre-reading"},{"type":"question","text":"What quality should a good human being have?"},{"type":"answer","text":"Honesty is an important quality because it builds trust and helps people live together peacefully."},{"type":"exercise","text":"1.1 Reading Comprehension — The Last Sermon of the Holy Prophet (PBUH)"},{"type":"question","text":"Exercise 1 — Choose the correct answers."},{"type":"answer","text":"1. (c) The migration and teachings of Prophet Muhammad (PBUH).\n2. (d) All of the above."},{"type":"question","text":"Exercise 2 — Vocabulary meanings."},{"type":"answer","text":"ancestors: earlier generations; migrate: move to another place; aggressive: hostile; hypocrites: people who pretend to believe something; pagans: people following polytheistic religions in this context; harmony: peaceful agreement; prohibited: forbidden; alliance: partnership; unified: united; consolidated: strengthened; astray: away from the right path; beware: be cautious; superiority: higher position; piety: devotion and righteousness; legitimate: lawful; equitable: fair; meritocracy: advancement based on ability and achievement; principle: basic rule."},{"type":"question","text":"Exercise 3 — Use ten words in sentences."},{"type":"answer","text":"1. We respect our ancestors.\n2. Some birds migrate in winter.\n3. People should avoid aggressive behaviour.\n4. We must live in harmony.\n5. Littering is prohibited here.\n6. The groups formed an alliance.\n7. The team unified its efforts.\n8. Beware of dishonest promises.\n9. The teacher treats pupils equitably.\n10. Honesty is a good principle."},{"type":"question","text":"Exercise 4 — Multiple-choice answers."},{"type":"answer","text":"1. (b) opposed him; 2. (c) 622 AD; 3. (c) Muslims, pagans, hypocrites and Jews; 4. (b) Uranah valley; 5. (c) 10 AH."},{"type":"question","text":"Exercise 5 — Right or wrong."},{"type":"answer","text":"1 Right; 2 Wrong; 3 Right (the book says about 200 miles); 4 Right; 5 Wrong; 6 Right; 7 Right; 8 Wrong; 9 Right; 10 Wrong."},{"type":"question","text":"Exercise 6 — Match the two columns."},{"type":"answer","text":"1–f; 2–g; 3–j; 4–i; 5–h; 6–b; 7–a; 8–d; 9–c; 10–e."},{"type":"exercise","text":"Exercise 7 — Complete the statements."},{"type":"question","text":"1. Why did most Quraish refuse Islam?"},{"type":"answer","text":"They thought the new message challenged their ancestral beliefs."},{"type":"question","text":"2. What began with the Hijra?"},{"type":"answer","text":"The Islamic calendar."},{"type":"question","text":"3. What did leaders in Madina discuss?"},{"type":"answer","text":"Peaceful coexistence and the security of the city."},{"type":"question","text":"4. What were the main points of the Charter of Madina?"},{"type":"answer","text":"The rights and responsibilities of communities, freedom of religion, and collective security with disputes referred for settlement."},{"type":"question","text":"5. How was the Muslim community strengthened?"},{"type":"answer","text":"The Prophet united the Arab tribes, introduced social and religious reforms, and developed administration."},{"type":"question","text":"6. Why was the farewell pilgrimage important?"},{"type":"answer","text":"It taught Muslims how to perform Hajj and conveyed the final sermon."},{"type":"question","text":"7. Why were listeners asked to pay close attention?"},{"type":"answer","text":"He indicated that he might not be among them again and asked them to pass on his teachings."},{"type":"question","text":"8. How can people receive their fair rights?"},{"type":"answer","text":"By practising honesty, justice and equality, and respecting the rights of others."},{"type":"exercise","text":"Exercise 8 — Chart activities"},{"type":"question","text":"1. Principles of peaceful coexistence"},{"type":"answer","text":"Freedom of religion; mutual duties; shared security; peaceful settlement of disputes."},{"type":"question","text":"2. Rights of other people"},{"type":"answer","text":"Protect lives and property, return entrusted possessions, respect the rights of women and men, and avoid causing harm."},{"type":"question","text":"3. Five teachings to practise daily"},{"type":"answer","text":"Be honest; keep promises; treat everyone equally; respect others’ property; help people in need."},{"type":"question","text":"4. Harmful practices and their effect"},{"type":"answer","text":"Dishonesty, discrimination, prejudice, misuse of others’ property and unfair treatment weaken trust and harm society."}]}]}
+{
+  "title": "My English IX — Unit 1",
+  "medium": "English",
+  "chapters": [
+    {
+      "title": "Unit 1 — Ethics and Character Building",
+      "source": "STBB My English IX, printed pp. 2–23. Original answer key; open tasks have model responses. Further units pending.",
+      "items": [
+        {
+          "type": "exercise",
+          "text": "Pre-reading"
+        },
+        {
+          "type": "question",
+          "text": "What quality should a good human being have?"
+        },
+        {
+          "type": "answer",
+          "text": "Honesty is an important quality because it builds trust and helps people live together peacefully."
+        },
+        {
+          "type": "exercise",
+          "text": "1.1 Reading Comprehension — The Last Sermon of the Holy Prophet (PBUH)"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Choose the correct answers."
+        },
+        {
+          "type": "answer",
+          "text": "1. (c) The migration and teachings of Prophet Muhammad (PBUH).\n2. (d) All of the above."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Vocabulary meanings."
+        },
+        {
+          "type": "answer",
+          "text": "ancestors: earlier generations; migrate: move to another place; aggressive: hostile; hypocrites: people who pretend to believe something; pagans: people following polytheistic religions in this context; harmony: peaceful agreement; prohibited: forbidden; alliance: partnership; unified: united; consolidated: strengthened; astray: away from the right path; beware: be cautious; superiority: higher position; piety: devotion and righteousness; legitimate: lawful; equitable: fair; meritocracy: advancement based on ability and achievement; principle: basic rule."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 3 — Use ten words in sentences."
+        },
+        {
+          "type": "answer",
+          "text": "1. We respect our ancestors.\n2. Some birds migrate in winter.\n3. People should avoid aggressive behaviour.\n4. We must live in harmony.\n5. Littering is prohibited here.\n6. The groups formed an alliance.\n7. The team unified its efforts.\n8. Beware of dishonest promises.\n9. The teacher treats pupils equitably.\n10. Honesty is a good principle."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 4 — Multiple-choice answers."
+        },
+        {
+          "type": "answer",
+          "text": "1. (b) opposed him; 2. (c) 622 AD; 3. (c) Muslims, pagans, hypocrites and Jews; 4. (b) Uranah valley; 5. (c) 10 AH."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 5 — Right or wrong."
+        },
+        {
+          "type": "answer",
+          "text": "1 Right; 2 Wrong; 3 Right (the book says about 200 miles); 4 Right; 5 Wrong; 6 Right; 7 Right; 8 Wrong; 9 Right; 10 Wrong."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 6 — Match the two columns."
+        },
+        {
+          "type": "answer",
+          "text": "1–f; 2–g; 3–j; 4–i; 5–h; 6–b; 7–a; 8–d; 9–c; 10–e."
+        },
+        {
+          "type": "exercise",
+          "text": "Exercise 7 — Complete the statements."
+        },
+        {
+          "type": "question",
+          "text": "1. Why did most Quraish refuse Islam?"
+        },
+        {
+          "type": "answer",
+          "text": "They thought the new message challenged their ancestral beliefs."
+        },
+        {
+          "type": "question",
+          "text": "2. What began with the Hijra?"
+        },
+        {
+          "type": "answer",
+          "text": "The Islamic calendar."
+        },
+        {
+          "type": "question",
+          "text": "3. What did leaders in Madina discuss?"
+        },
+        {
+          "type": "answer",
+          "text": "Peaceful coexistence and the security of the city."
+        },
+        {
+          "type": "question",
+          "text": "4. What were the main points of the Charter of Madina?"
+        },
+        {
+          "type": "answer",
+          "text": "The rights and responsibilities of communities, freedom of religion, and collective security with disputes referred for settlement."
+        },
+        {
+          "type": "question",
+          "text": "5. How was the Muslim community strengthened?"
+        },
+        {
+          "type": "answer",
+          "text": "The Prophet united the Arab tribes, introduced social and religious reforms, and developed administration."
+        },
+        {
+          "type": "question",
+          "text": "6. Why was the farewell pilgrimage important?"
+        },
+        {
+          "type": "answer",
+          "text": "It taught Muslims how to perform Hajj and conveyed the final sermon."
+        },
+        {
+          "type": "question",
+          "text": "7. Why were listeners asked to pay close attention?"
+        },
+        {
+          "type": "answer",
+          "text": "He indicated that he might not be among them again and asked them to pass on his teachings."
+        },
+        {
+          "type": "question",
+          "text": "8. How can people receive their fair rights?"
+        },
+        {
+          "type": "answer",
+          "text": "By practising honesty, justice and equality, and respecting the rights of others."
+        },
+        {
+          "type": "exercise",
+          "text": "Exercise 8 — Chart activities"
+        },
+        {
+          "type": "question",
+          "text": "1. Principles of peaceful coexistence"
+        },
+        {
+          "type": "answer",
+          "text": "Freedom of religion; mutual duties; shared security; peaceful settlement of disputes."
+        },
+        {
+          "type": "question",
+          "text": "2. Rights of other people"
+        },
+        {
+          "type": "answer",
+          "text": "Protect lives and property, return entrusted possessions, respect the rights of women and men, and avoid causing harm."
+        },
+        {
+          "type": "question",
+          "text": "3. Five teachings to practise daily"
+        },
+        {
+          "type": "answer",
+          "text": "Be honest; keep promises; treat everyone equally; respect others’ property; help people in need."
+        },
+        {
+          "type": "question",
+          "text": "4. Harmful practices and their effect"
+        },
+        {
+          "type": "answer",
+          "text": "Dishonesty, discrimination, prejudice, misuse of others’ property and unfair treatment weaken trust and harm society."
+        },
+        {
+          "type": "exercise",
+          "text": "1.2 Oral Communication"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Discuss unfair means in examinations."
+        },
+        {
+          "type": "answer",
+          "text": "Cheating can happen when students fear failure or are unprepared. It makes results unfair and weakens learning. Students should prepare regularly, ask teachers for help and follow examination rules. Schools should promote honesty and supervise examinations fairly."
+        },
+        {
+          "type": "exercise",
+          "text": "1.3 Language Practice — Second Conditional"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Match the clauses."
+        },
+        {
+          "type": "answer",
+          "text": "1–g; 2–f; 3–d; 4–b; 5–c; 6–h; 7–a; 8–e."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Complete the conditional ideas (model answers)."
+        },
+        {
+          "type": "answer",
+          "text": "a. If she studied harder, she would get higher marks.\nb. If you grew several crops, you could earn more.\nc. People would fly if they had wings.\nd. If I owned a camera, I would take photographs.\ne. They might win if they worked as a team.\nf. If Abdullah lived with his family, he could save money.\ng. The family would move to the city if their father allowed it.\nh. She would become a doctor if she received medical education."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 3 — Complete the conversation in order."
+        },
+        {
+          "type": "answer",
+          "text": "1. swam; would fall sick.\n2. would fall sick; swam.\n3. went to the park; would not come.\n4. went to the museum; would not join us.\n5. would not enjoy; went to the museum.\n6. wanted; could not do.\n7. wanted; could not agree."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 4 — Punctuate the passage about habits."
+        },
+        {
+          "type": "answer",
+          "text": "Paragraph 1: put question marks after the opening question and the question about types of behaviour. End the statements about looking for an answer, asking Google, the 21-day answer, forming a habit, not finding an answer, the examples and the unbroken chain with full stops. Capitalize I and Google; separate the list of activities with commas.\nParagraph 2: capitalize Mr Mohan and Multan University; separate sentences about the initial belief, the research, choosing a habit and the daily repetition. Introduce the final question with a capital and end it with a question mark.\nParagraph 3: use full stops after the statements about formation time, shortest and longest durations, breakfast and the last conclusion. Use question marks only for direct questions. The textbook describes a research claim; it is not a universal rule."
+        },
+        {
+          "type": "exercise",
+          "text": "1.4 Writing"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Analyse the descriptive essay about deserts."
+        },
+        {
+          "type": "answer",
+          "text": "The final sentence of the introduction introduces the Sahara. The first body paragraph describes oases and their importance; the second describes the Sahara’s land and water sources. The conclusion summarizes the landscape and discusses travel risks and how modern transport reduces them."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Write a four-paragraph description of a school playground."
+        },
+        {
+          "type": "answer",
+          "text": "Our school playground is an open space beside the classrooms. Its size, surroundings and daily activities make it a special part of our school.\nThe ground is broad and level, with trees along one side. There is enough space for cricket, football and running. A boundary wall separates it from the road.\nAt break time the playground becomes lively. Students play in groups and practise games under their teachers’ guidance. In the morning we gather there for assembly.\nIn short, our playground provides space for exercise, friendship and teamwork. We should keep it clean and look after its trees."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 3 — Compare the two letters to editors."
+        },
+        {
+          "type": "answer",
+          "text": "a. Daily Dawn and Express Tribune.\nb. First: a man; second: a woman, as indicated by the greetings.\nc. Road accidents; plastic waste and its effects.\nd. Both provide reasons.\ne. Both suggest action.\nf. The second writer is named; the first uses a general description.\ng. Possibly to protect privacy or focus attention on the concern instead of the individual."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 4 — Letter to the editor about a local problem (model)."
+        },
+        {
+          "type": "answer",
+          "text": "17 December 2026\nThe Editor, Daily Dawn, Karachi\nSubject: Waste collection in our area\nDear Sir,\nGarbage often remains on the streets near our school. It creates unpleasant smells and attracts insects.\nThe problem may be caused by too few bins and irregular collection. Some residents also throw rubbish in public spaces.\nI request the authorities to provide covered bins and arrange regular collection. Residents should use the bins and help keep the streets clean.\nYours faithfully,\nA concerned student"
+        },
+        {
+          "type": "exercise",
+          "text": "1.5 Study Skills — Editing"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Correct the errors in The Wise King."
+        },
+        {
+          "type": "answer",
+          "text": "Key corrections: his sons; when he died; started; One; found; pearls; vessel; fourth; full of dust; first two; should; full stop after them; The; decided; story; one; keep; who; sad; they; brothers; the owner; their father; had; rich man; king; liked by all; They were amazed; king’s; were.\nMeaning: Four sons inherited different containers. The king assigned jewels and coins to the first two, cattle to the son with bones, and land to the son with dust. The brothers accepted his wise decision."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Edit The Four Seasons."
+        },
+        {
+          "type": "answer",
+          "text": "Paragraph 1: four sons; full stop after sons and He; to learn; he sent; at a pear tree.\nParagraph 2: in spring; the youngest son; gone; had seen; full stop after twisted and The; No, it; third son; looked; comma or semicolon after beautiful and it; disagreed with all.\nParagraph 3: sons; the tree’s life; told; Don’t; on the basis of.\nMeaning: Each son viewed the tree in a different season. Their father explained that no one should judge a person or a life from only one brief experience."
+        },
+        {
+          "type": "exercise",
+          "text": "1.6 Fun — Travel Brochure"
+        },
+        {
+          "type": "question",
+          "text": "Prepare a travel brochure (model)."
+        },
+        {
+          "type": "answer",
+          "text": "Discover Thatta — Heritage Travel Group. Visit the historic Shah Jahan Mosque and Makli’s monuments. Travel by road, carry drinking water and comfortable shoes, respect historic buildings and follow local guidance. Enjoy Sindhi crafts and local food. Plan your visit in pleasant weather and keep the sites clean."
+        }
+      ]
+    }
+  ]
+}

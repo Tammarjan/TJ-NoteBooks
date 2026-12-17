@@ -1,1 +1,340 @@
-{"title":"Secondary Stage English X — Unit 1 Reading","medium":"English","chapters":[{"title":"Unit 1 — Contributions of Notable Leaders","source":"STBB Secondary Stage English Book Two, Class X, pp. 3–10. Answers for The Wise Caliph (section 1.1); later sections pending.","items":[{"type":"exercise","text":"Pre-reading"},{"type":"question","text":"What makes a person good?"},{"type":"answer","text":"A good person is honest, kind, fair and willing to help others."},{"type":"question","text":"Should every wrong action be punished?"},{"type":"answer","text":"Fair decisions should consider the facts, the seriousness of the action, and whether a person has accepted responsibility."},{"type":"exercise","text":"1.1 Reading Comprehension — The Wise Caliph"},{"type":"exercise","text":"Exercise 1 — Short answers"},{"type":"question","text":"a. How many main characters are in the story?"},{"type":"answer","text":"Four."},{"type":"question","text":"b. Who are they?"},{"type":"answer","text":"Caliph Haroon-ur-Rashid, the Qazi, the rich man and the beggar."},{"type":"question","text":"c. Who received the horse?"},{"type":"answer","text":"The rich man, its rightful owner."},{"type":"question","text":"d. Was the false claimant punished?"},{"type":"answer","text":"No. The Caliph offered forgiveness if the rich man forgave him, and the rich man did."},{"type":"question","text":"Exercise 2 — Match vocabulary and meanings."},{"type":"answer","text":"1. disguise; 2. claims; 3. welfare; 4. mingle; 5. rags; 6. dispute; 7. resolve; 8. certain; 9. concerned; 10. motioned; 11. dismount; 12. puzzled; 13. winced; 14. neighed; 15. pronounced."},{"type":"question","text":"Exercise 3 — Correct the statements."},{"type":"answer","text":"1. The Qazi brought the case to the Caliph.\n2. The Qazi considered the case difficult.\n3. The rich man was asked to speak first.\n4. The beggar was asked to touch the horse first.\n5. The horse belonged to the rich man.\n6. The Caliph decided to be merciful.\n7. The rich man forgave the beggar and gave him gold coins."},{"type":"question","text":"Exercise 4 — Identify the speakers."},{"type":"answer","text":"1 rich man; 2 beggar; 3 beggar; 4 rich man; 5 beggar; 6 beggar; 7 rich man; 8 beggar; 9 beggar; 10 beggar; 11 rich man; 12 rich man; 13 beggar; 14 rich man; 15 beggar; 16 rich man."},{"type":"question","text":"Exercise 5 — Complete the statements."},{"type":"answer","text":"1. resolve the case in a just manner.\n2. but claimed the horse as his own.\n3. save me from this rich man’s cruelty and injustice.\n4. spent it on this horse.\n5. from the man he accused of theft.\n6. place their hands on the horse, one by one.\n7. wicked man.\n8. for your help, I lied about owning the horse."},{"type":"question","text":"Exercise 6 — Complete the reasons."},{"type":"answer","text":"a. He wanted direct knowledge of his people’s difficulties.\nb. He could not decide the difficult dispute.\nc. He felt sorry for the beggar, who was lame.\nd. He wanted to claim the horse for himself.\ne. He claimed that he wanted to help a stranger reach the city.\nf. It appeared not to like the beggar’s touch.\ng. It recognized and welcomed its owner’s touch.\nh. He showed kindness and generosity by forgiving the beggar and giving him money."},{"type":"exercise","text":"Exercise 7 — Answer the questions."},{"type":"question","text":"1. Why was Haroon-ur-Rashid respected?"},{"type":"answer","text":"He was known for his wisdom, justice and concern for his people."},{"type":"question","text":"2. How did the men look?"},{"type":"answer","text":"One appeared wealthy and was well dressed. The other wore torn clothes and appeared to be a beggar."},{"type":"question","text":"3. What was the dispute?"},{"type":"answer","text":"Both men claimed ownership of the same horse."},{"type":"question","text":"4. How did the Caliph determine the owner?"},{"type":"answer","text":"He asked both men to touch the horse. It showed dislike of the beggar’s touch but responded happily to the rich man."},{"type":"question","text":"5. On what condition was the beggar forgiven?"},{"type":"answer","text":"He had to obtain forgiveness from the rightful owner."},{"type":"question","text":"6. How did the rich man behave afterward?"},{"type":"answer","text":"He forgave the beggar and generously gave him gold coins."},{"type":"exercise","text":"Exercise 8 — Group presentation"},{"type":"question","text":"What should and should not a head of state do?"},{"type":"answer","text":"Should: protect rights, serve citizens, ensure justice, use public resources honestly and listen to people.\nShould not: discriminate, misuse power, take bribes, ignore people’s problems or make unfair decisions."}]}]}
+{
+  "title": "Secondary Stage English X — Unit 1",
+  "medium": "English",
+  "chapters": [
+    {
+      "title": "Unit 1 — Contributions of Notable Leaders",
+      "source": "STBB Secondary Stage English Book Two, Class X, printed pp. 3–23. Original answer key; open tasks have model responses. Further units pending.",
+      "items": [
+        {
+          "type": "exercise",
+          "text": "Pre-reading"
+        },
+        {
+          "type": "question",
+          "text": "What makes a person good?"
+        },
+        {
+          "type": "answer",
+          "text": "A good person is honest, kind, fair and willing to help others."
+        },
+        {
+          "type": "question",
+          "text": "Should every wrong action be punished?"
+        },
+        {
+          "type": "answer",
+          "text": "Fair decisions should consider the facts, the seriousness of the action, and whether a person has accepted responsibility."
+        },
+        {
+          "type": "exercise",
+          "text": "1.1 Reading Comprehension — The Wise Caliph"
+        },
+        {
+          "type": "exercise",
+          "text": "Exercise 1 — Short answers"
+        },
+        {
+          "type": "question",
+          "text": "a. How many main characters are in the story?"
+        },
+        {
+          "type": "answer",
+          "text": "Four."
+        },
+        {
+          "type": "question",
+          "text": "b. Who are they?"
+        },
+        {
+          "type": "answer",
+          "text": "Caliph Haroon-ur-Rashid, the Qazi, the rich man and the beggar."
+        },
+        {
+          "type": "question",
+          "text": "c. Who received the horse?"
+        },
+        {
+          "type": "answer",
+          "text": "The rich man, its rightful owner."
+        },
+        {
+          "type": "question",
+          "text": "d. Was the false claimant punished?"
+        },
+        {
+          "type": "answer",
+          "text": "No. The Caliph offered forgiveness if the rich man forgave him, and the rich man did."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Match vocabulary and meanings."
+        },
+        {
+          "type": "answer",
+          "text": "1. disguise; 2. claims; 3. welfare; 4. mingle; 5. rags; 6. dispute; 7. resolve; 8. certain; 9. concerned; 10. motioned; 11. dismount; 12. puzzled; 13. winced; 14. neighed; 15. pronounced."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 3 — Correct the statements."
+        },
+        {
+          "type": "answer",
+          "text": "1. The Qazi brought the case to the Caliph.\n2. The Qazi considered the case difficult.\n3. The rich man was asked to speak first.\n4. The beggar was asked to touch the horse first.\n5. The horse belonged to the rich man.\n6. The Caliph decided to be merciful.\n7. The rich man forgave the beggar and gave him gold coins."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 4 — Identify the speakers."
+        },
+        {
+          "type": "answer",
+          "text": "1 rich man; 2 beggar; 3 beggar; 4 rich man; 5 beggar; 6 beggar; 7 rich man; 8 beggar; 9 beggar; 10 beggar; 11 rich man; 12 rich man; 13 beggar; 14 rich man; 15 beggar; 16 rich man."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 5 — Complete the statements."
+        },
+        {
+          "type": "answer",
+          "text": "1. resolve the case in a just manner.\n2. but claimed the horse as his own.\n3. save me from this rich man’s cruelty and injustice.\n4. spent it on this horse.\n5. from the man he accused of theft.\n6. place their hands on the horse, one by one.\n7. wicked man.\n8. for your help, I lied about owning the horse."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 6 — Complete the reasons."
+        },
+        {
+          "type": "answer",
+          "text": "a. He wanted direct knowledge of his people’s difficulties.\nb. He could not decide the difficult dispute.\nc. He felt sorry for the beggar, who was lame.\nd. He wanted to claim the horse for himself.\ne. He claimed that he wanted to help a stranger reach the city.\nf. It appeared not to like the beggar’s touch.\ng. It recognized and welcomed its owner’s touch.\nh. He showed kindness and generosity by forgiving the beggar and giving him money."
+        },
+        {
+          "type": "exercise",
+          "text": "Exercise 7 — Answer the questions."
+        },
+        {
+          "type": "question",
+          "text": "1. Why was Haroon-ur-Rashid respected?"
+        },
+        {
+          "type": "answer",
+          "text": "He was known for his wisdom, justice and concern for his people."
+        },
+        {
+          "type": "question",
+          "text": "2. How did the men look?"
+        },
+        {
+          "type": "answer",
+          "text": "One appeared wealthy and was well dressed. The other wore torn clothes and appeared to be a beggar."
+        },
+        {
+          "type": "question",
+          "text": "3. What was the dispute?"
+        },
+        {
+          "type": "answer",
+          "text": "Both men claimed ownership of the same horse."
+        },
+        {
+          "type": "question",
+          "text": "4. How did the Caliph determine the owner?"
+        },
+        {
+          "type": "answer",
+          "text": "He asked both men to touch the horse. It showed dislike of the beggar’s touch but responded happily to the rich man."
+        },
+        {
+          "type": "question",
+          "text": "5. On what condition was the beggar forgiven?"
+        },
+        {
+          "type": "answer",
+          "text": "He had to obtain forgiveness from the rightful owner."
+        },
+        {
+          "type": "question",
+          "text": "6. How did the rich man behave afterward?"
+        },
+        {
+          "type": "answer",
+          "text": "He forgave the beggar and generously gave him gold coins."
+        },
+        {
+          "type": "exercise",
+          "text": "Exercise 8 — Group presentation"
+        },
+        {
+          "type": "question",
+          "text": "What should and should not a head of state do?"
+        },
+        {
+          "type": "answer",
+          "text": "Should: protect rights, serve citizens, ensure justice, use public resources honestly and listen to people.\nShould not: discriminate, misuse power, take bribes, ignore people’s problems or make unfair decisions."
+        },
+        {
+          "type": "exercise",
+          "text": "1.2 Oral Communication"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Organize the mixed dialogue by speaker."
+        },
+        {
+          "type": "answer",
+          "text": "A possible grouping: Amina — a, c; Hina — e, f, d; Mariam — h, b, g. The exercise practises agreement and disagreement; more than one sequence is possible. These fictional opinions are not medical advice."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Practise the roles."
+        },
+        {
+          "type": "answer",
+          "text": "Rotate Amina, Hina and Mariam among three pupils. Use expressions such as I agree, I think, and I see your point, but I disagree."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 3 — Discuss growing vegetables at home."
+        },
+        {
+          "type": "answer",
+          "text": "Amina: I think growing vegetables at home is useful.\nHina: I agree. It gives us fresh food.\nMariam: I disagree that everyone can do it; some people have no garden.\nAmina: Small pots can help where space is limited.\nHina: That makes sense. We can start with herbs.\nMariam: I agree that people who have suitable space can try."
+        },
+        {
+          "type": "exercise",
+          "text": "1.3 Language Practice — Capitalization and Punctuation"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Correct capitalization."
+        },
+        {
+          "type": "answer",
+          "text": "a. The; Shah Abdul Lateef Bhitai; Sindh.\nb. Sameer; Ali; Quetta; July.\nc. The; River Indus; Gilgit-Baltistan; Arabian Sea.\nd. The; Liaquat National Hospital; Stadium Road; Karachi.\ne. Are; Zahra; Samina; Mrs Afzal.\nf. The; Mount Everest; Himalayan; Nepal.\ng. We; Islamabad; March; Faisal Mosque.\nh. He; My; Asif Shaikh; London."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Add punctuation."
+        },
+        {
+          "type": "answer",
+          "text": "1. Separate clothes, food, water and blankets in the list; finish with a full stop.\n2. Hurrah! End the statement about winning with a full stop; capitalize We and separate the actions with commas.\n3. Comma after Nevertheless and between each clause; full stop at the end.\n4. Question mark inside the quotation; full stop after asked.\n5. Alas! End both statements with full stops.\n6. Comma after said; question mark inside the first speech; comma after know; full stops after Sabah and here.\n7. Comma after Moreover and after magazines; full stop at the end.\n8. Separate the three sounds with commas and end with an exclamation mark; use a semicolon before therefore and a comma after it.\n9. Wow! End surprise with an exclamation mark and coming with a question mark.\n10. Comma inside the first speech; Mr Jawad; full stop after Jawad; capitalize When and end the question with a question mark inside quotations."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 3 — Apostrophes and direct speech."
+        },
+        {
+          "type": "answer",
+          "text": "a. isn’t; don’t. Quote the words of Abdul Karim; use a comma before said.\nb. It’s. Quote the question and the statement separately.\nc. girl’s; I’ll; It’s; we’ll. Quote the father’s speech.\nd. Who’ll; can’t; I’ve. Quote each speaker’s words and use a question mark after house.\ne. I’ve; What’s; don’t. Its name has no apostrophe. Quote the question and both speakers.\nf. aren’t; I’m. Quote Rana’s and Sabiha’s words separately.\ng. Najma’s; I’ve; gate’s. Quote Nabila’s speech; comma after However.\nh. let’s; We’re; don’t. Quote the grandfather’s words; use a comma to address the children."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 4 — Correct the punctuation of the story."
+        },
+        {
+          "type": "answer",
+          "text": "Capitalize Rashid, Sajid, Sara, Javed, Asad, Ghufran, Tahir, Shahid and every I. Put quotation marks around the spoken words in each paragraph. Use commas before or after reporting clauses as appropriate. Use question marks for questions about the newspaper, who will join, whether Javed and Asad will come, who is present and whether they should enter. Use exclamation marks for surprise. Correct contractions: don’t, I’m, I’ll, you’re, who’ll, can’t, o’clock, I’ve, who’s, there’s, didn’t. Start a fresh sentence after each complete statement."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 5 — Add prefixes (row order)."
+        },
+        {
+          "type": "answer",
+          "text": "1. prepay, dishonest, impolite, unusual, illegal, irrelevant.\n2. preorder, uncertain, misunderstand, unselfish, disappear, unofficial.\n3. disobey, abnormal, unsuccessful, illiterate, unpleasant, nonsense.\n4. informal, illogical, unconscious, immortal, unbearable, disagree.\n5. misuse, irregular, impossible, uneasy, unfortunately, unhappy."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 5 — Add suffixes (row order)."
+        },
+        {
+          "type": "answer",
+          "text": "1. childish, helpful, reflection, strengthen, kindness, employment.\n2. powerful, accidental, saltish, responsive, survival, rejection.\n3. pollution, achievement, production, excitement, shameful, information.\n4. suggestion, enjoyment, equipment, agreement, comfortable, improvement.\n5. motherhood, attractive, amusement, relation, sadness, cheerful."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 6 — Fill in the blanks."
+        },
+        {
+          "type": "answer",
+          "text": "1. uneasy; 2. uncomfortable; 3. irregular; 4. childish; 5. pollution; 6. kindness; 7. unfortunately; 8. Reflection; 9. Rejection, unbearable; 10. information, unofficial."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 7 — Prefix, root and suffix in sentences."
+        },
+        {
+          "type": "answer",
+          "text": "1. Prepay: We prepay for tickets. Pay: I pay the bill. Payment: The payment was received.\n2. Unhappy: She felt unhappy. Happy: I am happy today. Happiness: Kindness brings happiness.\n3. Disagree: I disagree politely. Agree: We agree on the plan. Agreement: They reached an agreement.\n4. Preorder: I will preorder the book. Order: Please order the supplies. Orderly: Keep the room orderly.\n5. Misuse: Do not misuse water. Use: We use pencils. Useful: This map is useful.\n6. Disrespect: Never disrespect others. Respect: We respect our teachers. Respectful: Be respectful."
+        },
+        {
+          "type": "exercise",
+          "text": "1.4 Writing — Clustering and Paragraphs"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Add two ideas to the Sindh cluster."
+        },
+        {
+          "type": "answer",
+          "text": "Handicrafts and historical monuments."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Write a unified paragraph about Sindhi culture."
+        },
+        {
+          "type": "answer",
+          "text": "Sindh has a rich cultural heritage. Ajrak and Sindhi topi are familiar symbols of its traditions. Sindhi music, poetry and crafts express the history and creativity of its people. Festivals and family gatherings help pass these traditions to younger generations. These customs make Sindhi culture distinctive and valuable."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 3 — Cluster each topic."
+        },
+        {
+          "type": "answer",
+          "text": "Pollution: air, water, land, noise, causes and prevention.\nNatural disasters: floods, earthquakes, drought, damage, safety and recovery.\nSports: outdoor games, fitness, teamwork, rules and fair play."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 4 — Model paragraphs on selected areas."
+        },
+        {
+          "type": "answer",
+          "text": "Air pollution harms our surroundings and health. Smoke from vehicles and burning rubbish can make the air dirty. Cleaner transport and better waste management can reduce pollution. Everyone can help protect the air.\nFloods can damage houses, roads and crops. Early warnings, safe shelters and good drainage help reduce their effects. Communities should prepare before heavy rain.\nSports help young people become active and cooperative. Team games teach discipline, communication and respect for rules. Regular play can build healthy habits and friendships."
+        },
+        {
+          "type": "exercise",
+          "text": "1.5 Study Skills"
+        },
+        {
+          "type": "question",
+          "text": "Exercise 1 — Give one additional cause, place, time and solution for each problem."
+        },
+        {
+          "type": "answer",
+          "text": "1. Water shortage: leaking pipes; nearby villages; summer; repair leaks.\n2. Garbage: inadequate bins; markets; after closing; regular collection.\n3. Noise: loud horns; busy roads; rush hour; enforce noise rules.\n4. Dirty air: smoke; industrial areas; working hours; control emissions.\n5. Accidents: speeding; intersections; night; improve lighting and enforcement.\n6. Health problems: unsafe water; homes; rainy season; improve sanitation."
+        },
+        {
+          "type": "question",
+          "text": "Exercise 2 — Five student problems with three questions each."
+        },
+        {
+          "type": "answer",
+          "text": "1. Difficulty with maths: Why is it difficult? Which topics cause trouble? How can we practise?\n2. Late arrival: Why are pupils late? When does it happen? How can it be reduced?\n3. Missing books: Who needs books? Where can they get them? How can school help?\n4. Examination stress: When does it arise? What causes it? How can teachers support pupils?\n5. Poor attendance: Why do pupils miss school? When is attendance lowest? What can improve it?"
+        },
+        {
+          "type": "exercise",
+          "text": "1.6 Fun — Complete a Story"
+        },
+        {
+          "type": "question",
+          "text": "Model ending to the ghost story."
+        },
+        {
+          "type": "answer",
+          "text": "Four friends entered the old house while one waited outside. A loud noise frightened them, but they soon discovered that a loose window was moving in the wind. Javed was nervous and Rashid remained calm. They stayed briefly, then left together. At school they explained that ordinary sounds had made the house seem mysterious. They learned not to believe rumours without evidence."
+        }
+      ]
+    }
+  ]
+}
