@@ -22,3 +22,16 @@
 @font-face{font-family:"TJ Caveat";src:url("fonts/Caveat-400Regular.woff") format("woff");font-weight:400;font-display:swap}
 @font-face{font-family:"TJ Caveat";src:url("fonts/Caveat-700Bold.woff") format("woff");font-weight:700;font-display:swap}
 .vector-page{display:block;height:auto;margin:0 auto;background:white;box-shadow:0 2px 12px #16302422;flex-shrink:0}
+
+/* Teacher reading mode and dictionary */
+.reading-card{padding:18px;border:1px solid #dce4eb;background:#fff;border-radius:14px;margin:12px 0}
+.reading-card label{display:block;font-weight:700;margin-bottom:8px}
+.reading-card textarea{width:100%;box-sizing:border-box;min-height:9rem;padding:12px;font:inherit;line-height:1.55;color:#203040;background:#fbfdff;border:1px solid #becbd7;border-radius:9px;resize:vertical}
+.reading-hint,.word-note,.word-status{color:#526574;font-size:.88rem;margin:7px 0 12px}
+.reading-passage{font:1.25rem/1.95 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:break-word;color:#1c3042}
+button.tap-word{display:inline;padding:0;margin:0;min-height:0;background:transparent;border:0;border-radius:3px;color:inherit;font:inherit;line-height:inherit;text-decoration:underline;text-decoration-color:#8cabb8;text-decoration-thickness:1px;text-underline-offset:3px;cursor:pointer;box-shadow:none}
+button.tap-word:hover,button.tap-word:focus-visible{background:#dceeea;color:#114b41;outline:2px solid #4a9485;outline-offset:1px}
+.word-dialog{width:min(460px,calc(100vw - 28px));max-height:85dvh;overflow:auto;padding:18px;border:1px solid #dce4eb;border-radius:16px;background:white;color:#203040;box-shadow:0 16px 60px #15273938}
+.word-dialog::backdrop{background:#14263888}.word-dialog-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.word-dialog-head h2{margin:0;font-size:1.55rem;overflow-wrap:anywhere}.word-close{font-size:1.5rem;background:#edf2f5;color:#203040;min-width:44px;min-height:44px;padding:0;border:0;border-radius:50%}
+.word-languages{margin:10px 0 20px}.word-languages dt{font-weight:700;font-size:.82rem;color:#536878;padding-top:10px;border-top:1px solid #e1e8ed}.word-languages dd{margin:4px 0 11px;line-height:1.5;font-size:1.1rem}.word-languages dd[dir=rtl]{font-family:TJ Naskh,Arial,sans-serif;font-size:1.4rem;line-height:1.8}.word-note{margin-top:12px}
+@media print{button.tap-word{text-decoration:none!important;outline:none!important;color:inherit!important}.word-dialog,.reading-card textarea,.reading-card label,.reading-card .actions,.reading-hint{display:none!important}.reading-card{border:0;padding:0}}
