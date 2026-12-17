@@ -42,7 +42,8 @@
       "json": "notebooks/145.json",
       "pdf": "notebooks/145-handwritten.pdf",
       "referencePdf": "notebooks/145-handwritten.pdf",
-      "referenceKind": "generated"
+      "referenceKind": "generated",
+      "vectorPreview": "notebooks/145-preview.json"
     },
     {
       "id": 146,
@@ -51,7 +52,8 @@
       "json": "notebooks/146.json",
       "pdf": "notebooks/146-handwritten.pdf",
       "referencePdf": "notebooks/146-handwritten.pdf",
-      "referenceKind": "generated"
+      "referenceKind": "generated",
+      "vectorPreview": "notebooks/146-preview.json"
     },
     {
       "id": 147,
@@ -60,7 +62,8 @@
       "json": "notebooks/147.json",
       "pdf": "notebooks/147-handwritten.pdf",
       "referencePdf": "notebooks/147-handwritten.pdf",
-      "referenceKind": "generated"
+      "referenceKind": "generated",
+      "vectorPreview": "notebooks/147-preview.json"
     },
     {
       "id": 201,
@@ -69,7 +72,8 @@
       "json": "notebooks/201.json",
       "pdf": "notebooks/201-handwritten.pdf",
       "referencePdf": "notebooks/201-handwritten.pdf",
-      "referenceKind": "generated"
+      "referenceKind": "generated",
+      "vectorPreview": "notebooks/201-preview.json"
     }
   ]
 }

@@ -18,3 +18,7 @@
 /* Compact English print layout; preserves the margin and pen colours. */
 @media print{.paper[dir=ltr]{--rule:24px;--gutter:40px;font-size:15px}.paper[dir=ltr] h2{font-size:21px}.paper[dir=ltr] .margin-mark{font-size:11px}.paper[dir=ltr] .source{font-size:9px}}
 @media print{.paper[dir=ltr]{break-after:auto;page-break-after:auto}.paper[dir=ltr] h2{break-after:avoid;page-break-after:avoid}.paper[dir=ltr]+.paper[dir=ltr]{margin-top:12px}}
+
+@font-face{font-family:"TJ Caveat";src:url("fonts/Caveat-400Regular.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"TJ Caveat";src:url("fonts/Caveat-700Bold.woff") format("woff");font-weight:700;font-display:swap}
+.vector-page{display:block;height:auto;margin:0 auto;background:white;box-shadow:0 2px 12px #16302422;flex-shrink:0}
