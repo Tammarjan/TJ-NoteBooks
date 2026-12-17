@@ -24,7 +24,9 @@
       "verified": true,
       "status": "complete",
       "json": "notebooks/143.json",
-      "pdf": "notebooks/143.pdf"
+      "pdf": "notebooks/143.pdf",
+      "referencePdf": "notebooks/143-exact.pdf",
+      "referenceIndex": "notebooks/143-exact-pages.json"
     },
     {
       "id": 20,
