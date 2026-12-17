@@ -58,7 +58,7 @@
     {
       "id": 147,
       "verified": true,
-      "status": "partial",
+      "status": "complete",
       "json": "notebooks/147.json",
       "pdf": "notebooks/147-handwritten.pdf",
       "referencePdf": "notebooks/147-handwritten.pdf",
@@ -68,7 +68,7 @@
     {
       "id": 201,
       "verified": true,
-      "status": "partial",
+      "status": "complete",
       "json": "notebooks/201.json",
       "pdf": "notebooks/201-handwritten.pdf",
       "referencePdf": "notebooks/201-handwritten.pdf",
