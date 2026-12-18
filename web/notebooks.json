@@ -79,91 +79,101 @@
       "id": 6006,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-6-ur-01.pdf",
+      "pdf": "notebooks/maths-6-ur.pdf",
       "maths": true,
-      "exercise": "1.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-6-ur.json",
+      "units": 13
     },
     {
       "id": 270,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-6-sd-01.pdf",
+      "pdf": "notebooks/maths-6-sd.pdf",
       "maths": true,
-      "exercise": "1.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-6-sd.json",
+      "units": 13
     },
     {
       "id": 279,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-7-ur-01.pdf",
+      "pdf": "notebooks/maths-7-ur.pdf",
       "maths": true,
-      "exercise": "1.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-7-ur.json",
+      "units": 13
     },
     {
       "id": 282,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-7-sd-01.pdf",
+      "pdf": "notebooks/maths-7-sd.pdf",
       "maths": true,
-      "exercise": "1.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-7-sd.json",
+      "units": 13
     },
     {
       "id": 284,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-8-ur-01.pdf",
+      "pdf": "notebooks/maths-8-ur.pdf",
       "maths": true,
-      "exercise": "1.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-8-ur.json",
+      "units": 12
     },
     {
       "id": 272,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-8-sd-01.pdf",
+      "pdf": "notebooks/maths-8-sd.pdf",
       "maths": true,
-      "exercise": "1.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-8-sd.json",
+      "units": 12
     },
     {
       "id": 148,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-9-ur-01.pdf",
+      "pdf": "notebooks/maths-9-ur.pdf",
       "maths": true,
-      "exercise": "1.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-9-ur.json",
+      "units": 16
     },
     {
       "id": 275,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-9-sd-01.pdf",
+      "pdf": "notebooks/maths-9-sd.pdf",
       "maths": true,
-      "exercise": "1.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-9-sd.json",
+      "units": 16
     },
     {
       "id": 277,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-10-ur-01.pdf",
+      "pdf": "notebooks/maths-10-ur.pdf",
       "maths": true,
-      "exercise": "17.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-10-ur.json",
+      "units": 14
     },
     {
       "id": 285,
       "verified": false,
       "status": "partial",
-      "pdf": "notebooks/maths-10-sd-01.pdf",
+      "pdf": "notebooks/maths-10-sd.pdf",
       "maths": true,
-      "exercise": "17.1",
-      "editionMatched": false
+      "editionMatched": false,
+      "json": "notebooks/maths-10-sd.json",
+      "units": 14
     }
   ]
 }

@@ -15,7 +15,7 @@ const shown=books.filter(([id,n,l,t])=>(!textbookMode||id!==6006)&&(g===''||+g==
 $('results').textContent=shown.length+' '+(shown.length===1?'book':'books');$('total').textContent=books.length;$('ready').textContent=published.size;
 const wrap=$('cards');wrap.replaceChildren();if(!shown.length){wrap.append(node('div','No matching books. Try another class or language.','empty'));return}
 for(const [id,n,l,t] of shown){const card=node('article',null,'card'),meta=node('div',null,'meta'),isReady=published.has(id),mine=local.has(id);meta.append(node('span',grade(n)+' · '+l),node('span',textbookMode?(localTexts.has(id)?'Saved on device':'Official textbook'):isReady?(published.get(id).referenceKind==='generated'?(published.get(id).status==='complete'?'Complete · PDF':'In progress · PDF'):published.get(id).referencePdf?'Full PDF available':published.get(id).status==='partial'?'In progress':'Published'):mine?'My PDF':'Pending','tag'+(isReady||mine?' available':'')));card.append(meta,node('h3',t));const row=node('div',null,'actions');
-if(textbookMode){row.append(btn('Textbook details',()=>openTextbook(id),'button'));if(l==='English')row.append(btn('Clickable reading',()=>openReading(id)));if(localTexts.has(id))row.append(btn('Read saved textbook',()=>openTextbook(id,true),'button'));card.append(row);wrap.append(card);continue;}if(isReady){const e=published.get(id);if(validPath(e.referencePdf))row.append(btn(e.referenceKind==='generated'?'Handwritten PDF':'Full notebook',()=>openReference(id),'button'));if(e.maths){card.append(node('p','Maths · Ex. '+e.exercise+' · Selected solutions · Check your edition'));row.append(downloadLink(e.pdf,e.pdf.split('/').pop()))}row.append(btn(e.maths?'Read maths PDF':e.referencePdf?(e.referenceKind==='generated'?(e.status==='complete'?'Read text answer key':'Read available chapters'):e.status==='complete'?'Text answer key':'Checked chapter'):e.status==='partial'?'Read available chapters':'Read notebook',()=>openBook(id),e.referencePdf?'secondary':'button'));}if(mine)row.append(btn('My PDF',()=>openPrivate(id),'button'));if(id!==6006)row.append(btn('Textbook',()=>openTextbook(id)));row.append(btn(mine?'Replace PDF':'+ Import PDF',()=>{pickerKind='notebook';pickerId=id;$('pdfPicker').click()}));card.append(row);wrap.append(card)}}
+if(textbookMode){row.append(btn('Textbook details',()=>openTextbook(id),'button'));if(l==='English')row.append(btn('Clickable reading',()=>openReading(id)));if(localTexts.has(id))row.append(btn('Read saved textbook',()=>openTextbook(id,true),'button'));card.append(row);wrap.append(card);continue;}if(isReady){const e=published.get(id);if(validPath(e.referencePdf))row.append(btn(e.referenceKind==='generated'?'Handwritten PDF':'Full notebook',()=>openReference(id),'button'));if(e.maths){card.append(node('p','Maths · '+e.units+' units · Selected solutions · Check your edition'));row.append(downloadLink(e.pdf,e.pdf.split('/').pop()))}row.append(btn(e.maths?'Read online':e.referencePdf?(e.referenceKind==='generated'?(e.status==='complete'?'Read text answer key':'Read available chapters'):e.status==='complete'?'Text answer key':'Checked chapter'):e.status==='partial'?'Read available chapters':'Read notebook',()=>openBook(id),e.referencePdf?'secondary':'button'));}if(mine)row.append(btn('My PDF',()=>openPrivate(id),'button'));if(id!==6006)row.append(btn('Textbook',()=>openTextbook(id)));row.append(btn(mine?'Replace PDF':'+ Import PDF',()=>{pickerKind='notebook';pickerId=id;$('pdfPicker').click()}));card.append(row);wrap.append(card)}}
 let pdfSession=0,pdfLoading=null,scanObjectUrl=null;
 function clearViewer(){window.TJWords?.close();pdfSession++;if(scanObjectUrl){URL.revokeObjectURL(scanObjectUrl);scanObjectUrl=null}if(pdfLoading){pdfLoading.destroy().catch(()=>{});pdfLoading=null}if(objectUrl){URL.revokeObjectURL(objectUrl);objectUrl=null}$('viewer').replaceChildren();$('readerActions').replaceChildren()}
 function showReader(title,meta){clearViewer();$('library').hidden=true;$('reader').hidden=false;$('bookname').textContent=title;$('bookmeta').textContent=meta;window.scrollTo(0,0)}
@@ -28,7 +28,44 @@ function htmlReader(data,entry){const a=$('readerActions');const select=node('se
 function openReading(id){const b=books.find(x=>x[0]===id);current=id||null;showReader(b?b[3]:'Clickable reading',b?grade(b[1])+' · English reading':'English · Teacher reading tool');if(b)$('readerActions').append(btn('Textbook details',()=>openTextbook(id)));$('viewer').append(node('p','Paste a passage, import a text file, or open a saved text-based PDF. Tap English words to see meanings.','reading-hint'));TJWords.editor($('viewer'),id||'general')}
 function openReference(id){const b=books.find(x=>x[0]===id),e=published.get(id);if(!e||!validPath(e.referencePdf))return;current=id;showReader(b[3],grade(b[1])+' · '+b[2]+(e.referenceKind==='generated'?(e.status==='complete'?' · Complete notebook, handwritten PDF':' · Available sections, handwritten PDF'):' · Full notebook, user-approved; chapter-by-chapter verification pending'));if(validPath(e.vectorPreview))vectorReader(e.referencePdf,e.vectorPreview,b[3]+'-'+b[2]+'.pdf');else if(validPath(e.referenceIndex))scanReader(e.referencePdf,e.referenceIndex,b[3]+'-'+b[2]+'.pdf');else pdfReader(e.referencePdf,b[3]+'-'+b[2]+'.pdf',false);$('readerActions').append(btn('Save offline',async()=>{try{const c=await caches.open('tj-content-v1');for(const p of [e.referencePdf,e.referenceIndex,e.vectorPreview].filter(validPath))await c.add(p);alert('PDF saved offline.')}catch(e){alert('Unable to save PDF.')}}),btn(e.referenceKind==='generated'?(e.status==='complete'?'Read text answer key':'Read available chapters'):'Read text answer key',()=>openBook(id)));}
 
-async function openBook(id){const b=books.find(x=>x[0]===id),entry=published.get(id);if(!entry)return;current=id;showReader(b[3],grade(b[1])+' · '+b[2]+(entry.maths?' · Selected solutions · Ex. '+entry.exercise:entry.status==='partial'?' · Partial notebook':' · Published notebook'));try{if(entry.json){const res=await fetch(entry.json);if(!res.ok)throw Error('Notebook not available');const data=await res.json();if(current!==id)return;htmlReader(data,entry)}else if(entry.pdf){pdfReader(entry.pdf,entry.maths?entry.pdf.split('/').pop():b[3]+'.pdf',false);$('readerActions').append(btn('Save offline',async()=>{try{await (await caches.open('tj-content-v1')).add(entry.pdf);alert('PDF saved offline.')}catch(e){alert('Unable to save PDF.')}}))}}catch(e){$('viewer').append(node('p','Unable to open this notebook. Try again online.','empty'))}}
+function mathsReader(chapters,entry,b){
+ const actions=$('readerActions'),viewer=$('viewer'),lang=b[2]==='Sindhi'?'sd':'ur',offset=b[1]===10?17:1;
+ const select=node('select');select.className='math-select';select.setAttribute('aria-label','Maths unit');
+ chapters.forEach((u,i)=>select.add(new Option('Unit '+(i+offset)+'   •   '+u.ex,String(i))));
+ select.add(new Option('All units','all'));
+ const prev=btn('← Previous',()=>move(-1)),next=btn('Next →',()=>move(1));
+ const save=btn('Save offline',async()=>{
+  try{save.disabled=true;const cache=await caches.open('tj-content-v1');await cache.addAll([entry.json,entry.pdf]);save.textContent='Saved offline'}
+  catch{save.textContent='Retry offline save'}finally{save.disabled=false}
+ });
+ const picker=node('label',null,'math-picker'),caption=node('span');
+ picker.append(caption,select);
+ actions.append(picker,prev,next,btn('Print / save A4',printPaper),downloadLink(entry.pdf,entry.pdf.split('/').pop()),save);
+ function move(n){select.value=String(Number(select.value)+n);draw()}
+ function draw(){
+  const all=select.value==='all',idx=Number(select.value);
+  caption.textContent=all?'All units':'Unit '+(idx+offset)+' · '+chapters[idx].title;
+  prev.disabled=all||idx===0;next.disabled=all||idx===chapters.length-1;
+  viewer.replaceChildren();
+  chapters.forEach((u,i)=>{
+   if(!all&&i!==idx)return;
+   const page=node('article',null,'math-notes');page.lang=lang;
+   const title=node('h2');title.dir='rtl';title.append(node('mark',u.title));
+   page.append(node('div','Unit '+(i+offset)+' · Selected solutions','math-caption'),title,node('div',u.ex,'math-ex'));
+   for(const raw of u.lines){
+    const type=raw.startsWith('?')?'math-q':raw.startsWith('#')?'math-ex':'math-a';
+    const p=node('div',raw.replace(/^[?#]/,''),type);
+    p.dir=/^[{\s]*[\u0600-\u06ff]/.test(p.textContent)?'rtl':'ltr';
+    page.append(p)
+   }
+   viewer.append(page)
+  });
+  viewer.scrollTop=0;
+ }
+ select.onchange=draw;draw()
+}
+
+async function openBook(id){const b=books.find(x=>x[0]===id),entry=published.get(id);if(!entry)return;current=id;showReader(b[3],grade(b[1])+' · '+b[2]+(entry.maths?' · Selected solutions · '+entry.units+' units':entry.status==='partial'?' · Partial notebook':' · Published notebook'));try{if(entry.json){const res=await fetch(entry.json);if(!res.ok)throw Error('Notebook not available');const data=await res.json();if(current!==id)return;if(entry.maths)return mathsReader(data,entry,b);htmlReader(data,entry)}else if(entry.pdf){pdfReader(entry.pdf,entry.maths?entry.pdf.split('/').pop():b[3]+'.pdf',false);$('readerActions').append(btn('Save offline',async()=>{try{await (await caches.open('tj-content-v1')).add(entry.pdf);alert('PDF saved offline.')}catch(e){alert('Unable to save PDF.')}}))}}catch(e){$('viewer').append(node('p','Unable to open this notebook. Try again online.','empty'))}}
 // Lightweight scalable previews of the generated PDF, with no PDF plugin required.
 function vectorReader(url,preview,name){
  const a=$('readerActions');a.append(downloadLink(url,name),link('Open PDF / print',url));
@@ -61,4 +98,4 @@ $('notebookTab').onclick=()=>{mode='notebooks';render()};$('textbookTab').onclic
 for(const id of ['search','grade','medium','availability'])$(id).oninput=render;
 for(let n=0;n<=12;n++)$('grade').add(new Option(grade(n),n));
 function connection(){$('connection').textContent=navigator.onLine?'Online':'Offline'}addEventListener('online',connection);addEventListener('offline',connection);connection();
-async function init(){try{db=await openDB();const keys=await task('readonly',s=>s.getAllKeys());local=new Set(keys.filter(k=>typeof k==='number'));localTexts=new Set(keys.filter(k=>typeof k==='string'&&k.startsWith('textbook:')).map(k=>Number(k.split(':')[1])))}catch(e){say('Private PDF storage is unavailable in this browser.')}try{const [c,n]=await Promise.all([fetch('catalog.json'),fetch('notebooks.json?v=16')]);if(!c.ok||!n.ok)throw Error();books=await c.json();books.push([6006,6,"Urdu","Riazi VI · Urdu guide"]);const manifest=await n.json();published=new Map(manifest.notebooks.filter(x=>(x.verified===true||x.maths===true&&x.status==="partial")&&(validPath(x.json)||validPath(x.pdf))).map(x=>[x.id,x]));render()}catch(e){say('The catalog is unavailable. Connect to the internet and reload.')}if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}init();
+async function init(){try{db=await openDB();const keys=await task('readonly',s=>s.getAllKeys());local=new Set(keys.filter(k=>typeof k==='number'));localTexts=new Set(keys.filter(k=>typeof k==='string'&&k.startsWith('textbook:')).map(k=>Number(k.split(':')[1])))}catch(e){say('Private PDF storage is unavailable in this browser.')}try{const [c,n]=await Promise.all([fetch('catalog.json'),fetch('notebooks.json?v=17')]);if(!c.ok||!n.ok)throw Error();books=await c.json();books.push([6006,6,"Urdu","Riazi VI · Urdu guide"]);const manifest=await n.json();published=new Map(manifest.notebooks.filter(x=>(x.verified===true||x.maths===true&&x.status==="partial")&&(validPath(x.json)||validPath(x.pdf))).map(x=>[x.id,x]));const query=new URLSearchParams(location.search);if(query.get('subject')==='maths')$('search').value='maths';render();const target=Number(query.get('maths'));if(published.get(target)?.maths)openBook(target)}catch(e){say('The catalog is unavailable. Connect to the internet and reload.')}if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}init();

@@ -35,3 +35,19 @@ button.tap-word:hover,button.tap-word:focus-visible{background:#dceeea;color:#11
 .word-dialog::backdrop{background:#14263888}.word-dialog-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.word-dialog-head h2{margin:0;font-size:1.55rem;overflow-wrap:anywhere}.word-close{font-size:1.5rem;background:#edf2f5;color:#203040;min-width:44px;min-height:44px;padding:0;border:0;border-radius:50%}
 .word-languages{margin:10px 0 20px}.word-languages dt{font-weight:700;font-size:.82rem;color:#536878;padding-top:10px;border-top:1px solid #e1e8ed}.word-languages dd{margin:4px 0 11px;line-height:1.5;font-size:1.1rem}.word-languages dd[dir=rtl]{font-family:TJ Naskh,Arial,sans-serif;font-size:1.4rem;line-height:1.8}.word-note{margin-top:12px}
 @media print{button.tap-word{text-decoration:none!important;outline:none!important;color:inherit!important}.word-dialog,.reading-card textarea,.reading-card label,.reading-card .actions,.reading-hint{display:none!important}.reading-card{border:0;padding:0}}
+
+.math-select{max-width:100%;min-width:0;font:18px "TJ Naskh",system-ui}
+.math-notes{max-width:780px;margin:0 auto 18px;box-shadow:0 2px 8px #27393712;padding:24px 24px 40px 54px;background:linear-gradient(90deg,transparent 34px,#e39b99 35px,transparent 36px),repeating-linear-gradient(#fffefa 0 35px,#d1deef 35px 36px);font:24px/36px "TJ Caveat",sans-serif;overflow-wrap:anywhere;white-space:pre-wrap}
+.math-notes [dir=rtl]{font:22px/36px "TJ Naskh",serif;text-align:right}
+.math-notes h2[dir]{margin:0;font-size:27px;color:#1c2d40}
+.math-notes mark{padding:0 .3em;background:linear-gradient(transparent 28%,#ffe684 29% 85%,transparent 86%);color:inherit}
+.math-notes .math-caption{font:13px/36px system-ui;color:#51667a}
+.math-a{color:#11469f}.math-q{color:#15191d}.math-ex{color:#bb2737;font-weight:bold}
+.math-notes .math-a:nth-child(3n){transform:rotate(-.15deg)}
+@media(max-width:550px){.math-notes{padding:12px 10px 24px 28px;background:linear-gradient(90deg,transparent 15px,#e39b99 16px,transparent 17px),repeating-linear-gradient(#fffefa 0 35px,#d1deef 35px 36px);font-size:21px}.math-notes [dir=rtl]{font-size:20px}.math-notes .math-caption{font-size:11px}.math-select{width:100%}}
+@media print{.math-notes{print-color-adjust:exact;box-shadow:none;margin:0;break-inside:avoid;padding:0 12px 24px 45px}.math-notes h2,.math-ex,.math-q{break-after:avoid}.math-a{break-inside:avoid}}
+#readerActions select.math-select{height:55px;padding:0 12px;line-height:normal;font-family:system-ui,"TJ Naskh",sans-serif;font-size:16px}
+.math-picker{display:flex;position:relative;align-items:center;width:100%;min-height:50px;padding:6px 36px 6px 12px;font:18px/1.7 "TJ Naskh",system-ui;border:1px solid var(--border);border-radius:10px;background:white;color:#173e35}
+.math-picker:after{content:"⌄";position:absolute;right:14px;pointer-events:none}
+.math-picker:focus-within{outline:3px solid #e8b64a}
+#readerActions .math-picker select.math-select{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
