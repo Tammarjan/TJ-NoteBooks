@@ -74,6 +74,96 @@
       "referencePdf": "notebooks/201-handwritten.pdf",
       "referenceKind": "generated",
       "vectorPreview": "notebooks/201-preview.json"
+    },
+    {
+      "id": 6006,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-6-ur-01.pdf",
+      "maths": true,
+      "exercise": "1.1",
+      "editionMatched": false
+    },
+    {
+      "id": 270,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-6-sd-01.pdf",
+      "maths": true,
+      "exercise": "1.1",
+      "editionMatched": false
+    },
+    {
+      "id": 279,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-7-ur-01.pdf",
+      "maths": true,
+      "exercise": "1.1",
+      "editionMatched": false
+    },
+    {
+      "id": 282,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-7-sd-01.pdf",
+      "maths": true,
+      "exercise": "1.1",
+      "editionMatched": false
+    },
+    {
+      "id": 284,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-8-ur-01.pdf",
+      "maths": true,
+      "exercise": "1.1",
+      "editionMatched": false
+    },
+    {
+      "id": 272,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-8-sd-01.pdf",
+      "maths": true,
+      "exercise": "1.1",
+      "editionMatched": false
+    },
+    {
+      "id": 148,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-9-ur-01.pdf",
+      "maths": true,
+      "exercise": "1.1",
+      "editionMatched": false
+    },
+    {
+      "id": 275,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-9-sd-01.pdf",
+      "maths": true,
+      "exercise": "1.1",
+      "editionMatched": false
+    },
+    {
+      "id": 277,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-10-ur-01.pdf",
+      "maths": true,
+      "exercise": "17.1",
+      "editionMatched": false
+    },
+    {
+      "id": 285,
+      "verified": false,
+      "status": "partial",
+      "pdf": "notebooks/maths-10-sd-01.pdf",
+      "maths": true,
+      "exercise": "17.1",
+      "editionMatched": false
     }
   ]
 }
